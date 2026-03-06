@@ -27,45 +27,9 @@ Le projet met en pratique plusieurs concepts avancés étudiés dans le cours **
 
 ---
 
-# Structure du projet
 
-```
-src
- ├── main
- │   ├── java
- │   │   └── com.example
- │   │       ├── model
- │   │       │    ├── Utilisateur.java
- │   │       │    ├── Salle.java
- │   │       │    ├── Reservation.java
- │   │       │    ├── Equipement.java
- │   │       │    └── StatutReservation.java
- │   │       │
- │   │       ├── repository
- │   │       │    ├── UtilisateurRepository.java
- │   │       │    ├── SalleRepository.java
- │   │       │    └── ReservationRepository.java
- │   │       │
- │   │       ├── service
- │   │       │    ├── SalleService.java
- │   │       │    └── ReservationService.java
- │   │       │
- │   │       ├── util
- │   │       │    ├── JPAUtil.java
- │   │       │    ├── DataInitializer.java
- │   │       │    └── PaginationResult.java
- │   │       │
- │   │       └── test
- │   │            └── TestScenarios.java
- │   │
- │   └── resources
- │        ├── persistence.xml
- │        └── ehcache.xml
- │
- └── test
-```
 
----
+-
 
 # Modèle de données
 
